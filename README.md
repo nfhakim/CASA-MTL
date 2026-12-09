@@ -64,7 +64,27 @@ L = α · L_aspect + (1 − α) · L_sentiment
 | Fig. 4 (aspect detection vs. α) | `plots/fig4_aspect_detection_vs_alpha.png` |
 | Fig. 5 (sentiment classification vs. α) | `plots/fig5_sentiment_classification_vs_alpha.png` |
 
-The `metrics/` folder contains the verbatim notebook outputs backing every number above; the `supp_*_VALIDATION_*.png` plots are the validation-set versions of Figs. 3–5 (not in the paper, kept for reference).
+The `metrics/` folder contains the verbatim notebook outputs backing every number above.
+
+## Result plots
+
+### Combined aspect + sentiment classification vs. loss weight α (Fig. 3)
+
+![Fig. 3 — Combined aspect and sentiment classification performance metrics vs. loss weight](plots/fig3_combined_aspectsentiment_vs_alpha.png)
+
+### Aspect detection vs. loss weight α (Fig. 4)
+
+![Fig. 4 — Aspect detection performance metrics vs. loss weight](plots/fig4_aspect_detection_vs_alpha.png)
+
+### Sentiment classification vs. loss weight α (Fig. 5)
+
+![Fig. 5 — Sentiment classification performance metrics vs. loss weight](plots/fig5_sentiment_classification_vs_alpha.png)
+
+### Supplementary: validation-set versions (not in the paper)
+
+| Combined | Aspect | Sentiment |
+|---|---|---|
+| ![Validation combined](plots/supp_combined_VALIDATION_vs_alpha.png) | ![Validation aspect](plots/supp_aspect_VALIDATION_vs_alpha.png) | ![Validation sentiment](plots/supp_sentiment_VALIDATION_vs_alpha.png) |
 
 ## Implementation notes
 

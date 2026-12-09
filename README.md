@@ -60,9 +60,9 @@ L = α · L_aspect + (1 − α) · L_sentiment
 | Table III (fine-tuning parameters) | `[FINAL][Skripsi]CASA-MTL-Shuffle.ipynb` |
 | Table IV (combined task, 96.16 vs 94.78) | baseline cell 36; MTL `metrics/[FINAL][FIX]MTL-unified.ipyn_cell29_0.txt` (α = 0.55) |
 | Table V (aspect 96.93 / sentiment 94.13) | `metrics/[FINAL][FIX]MTL-split-fix.ip_cell33_0.txt` & `..._cell34_0.txt` (α = 0.55) |
-| Fig. 3 (combined metrics vs. α) | `plots/fig3_combined_aspectsentiment_vs_alpha.png` |
-| Fig. 4 (aspect detection vs. α) | `plots/fig4_aspect_detection_vs_alpha.png` |
-| Fig. 5 (sentiment classification vs. α) | `plots/fig5_sentiment_classification_vs_alpha.png` |
+| Fig. 3 (combined metrics vs. α) | `plots/fig3-combined-metrics.png` |
+| Fig. 4 (aspect detection vs. α) | `plots/fig4-aspect-detection.png` |
+| Fig. 5 (sentiment classification vs. α) | `plots/fig5-sentiment-classification.png` |
 
 The `metrics/` folder contains the verbatim notebook outputs backing every number above.
 
@@ -70,21 +70,21 @@ The `metrics/` folder contains the verbatim notebook outputs backing every numbe
 
 ### Combined aspect + sentiment classification vs. loss weight α (Fig. 3)
 
-![Fig. 3 — Combined aspect and sentiment classification performance metrics vs. loss weight](plots/fig3_combined_aspectsentiment_vs_alpha.png)
+![Fig. 3 — Combined aspect and sentiment classification performance metrics vs. loss weight](plots/fig3-combined-metrics.png)
 
 ### Aspect detection vs. loss weight α (Fig. 4)
 
-![Fig. 4 — Aspect detection performance metrics vs. loss weight](plots/fig4_aspect_detection_vs_alpha.png)
+![Fig. 4 — Aspect detection performance metrics vs. loss weight](plots/fig4-aspect-detection.png)
 
 ### Sentiment classification vs. loss weight α (Fig. 5)
 
-![Fig. 5 — Sentiment classification performance metrics vs. loss weight](plots/fig5_sentiment_classification_vs_alpha.png)
+![Fig. 5 — Sentiment classification performance metrics vs. loss weight](plots/fig5-sentiment-classification.png)
 
 ### Supplementary: validation-set versions (not in the paper)
 
 | Combined | Aspect | Sentiment |
 |---|---|---|
-| ![Validation combined](plots/supp_combined_VALIDATION_vs_alpha.png) | ![Validation aspect](plots/supp_aspect_VALIDATION_vs_alpha.png) | ![Validation sentiment](plots/supp_sentiment_VALIDATION_vs_alpha.png) |
+| ![Validation combined](plots/supp-combined-validation.png) | ![Validation aspect](plots/supp-aspect-validation.png) | ![Validation sentiment](plots/supp-sentiment-validation.png) |
 
 ## Implementation notes
 

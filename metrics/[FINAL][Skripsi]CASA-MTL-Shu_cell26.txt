@@ -1,0 +1,3 @@
+# [FINAL][Skripsi]CASA-MTL-Shuffle.ipynb cell 26
+
+(Epoch 74) VALID LOSS:0.9202

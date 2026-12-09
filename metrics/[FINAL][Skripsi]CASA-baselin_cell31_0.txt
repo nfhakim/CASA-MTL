@@ -1,0 +1,4 @@
+# [FINAL][Skripsi]CASA-baseline.ipynb cell 31 output 0
+
+{'precision_flattened_aspect': 0.9413142042189063,
+ 'precision_flattened_sentiment': 0.7769702842377262}

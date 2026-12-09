@@ -1,0 +1,8 @@
+# [FINAL][FIX]MTL-split-fix.ipynb cell 35 output 0
+
+{'f1_flattened_aspect': 0.9640920716112532,
+ 'f1_flattened_sentiment': 0.9409047328510416,
+ 'precision_flattened_aspect': 0.9583560647390434,
+ 'precision_flattened_sentiment': 0.9334760273972602,
+ 'recall_flattened_aspect': 0.9701353339827155,
+ 'recall_flattened_sentiment': 0.9501244665718349}

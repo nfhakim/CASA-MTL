@@ -1,0 +1,6 @@
+# [FINAL][Skripsi]CASA-baseline.ipynb cell 39 output 0
+
+{'f1_flattened_aspect': 0.9632674205043144,
+ 'f1_flattened_sentiment': 0.9032534246575342,
+ 'avg_f1_aspect': 0.9654141474522628,
+ 'avg_f1_sentiment': 0.9023973858365872}

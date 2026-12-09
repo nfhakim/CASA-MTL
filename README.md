@@ -91,7 +91,6 @@ The `metrics/` folder contains the verbatim notebook outputs backing every numbe
 
 ## Implementation notes
 
-- Loss for each task is plain cross-entropy (PyTorch); no class weighting was used — per-class weight tensors in the MTL notebook are a commented-out, abandoned experiment.
 - Sentiment classifiers are masked: their loss counts only for samples where aspect detection labels the aspect as present (conditional factor `V_asp` in Eq. 2 of the paper).
 - Dataset: CASA car reviews from IndoNLU — 810 train / 90 validation / 180 test.
 

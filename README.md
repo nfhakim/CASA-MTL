@@ -9,6 +9,8 @@ This repository contains the code, experiment outputs, and result snapshots behi
 
 © 2024 IEEE. The published paper is available via IEEE Xplore through the DOI above.
 
+📄 A slide deck summarizing the work is included in this repo: [`Conference-Presentation.pdf`](Conference-Presentation.pdf).
+
 ## What this research does
 
 Aspect-Based Sentiment Analysis (ABSA) predicts not just *overall* sentiment, but the sentiment tied to specific aspects of a product. Prior work on the IndoNLU CASA car-review dataset (1080 reviews, 6 aspects: fuel, machine, others, part, price, service) used a **multi-label learning (MLL)** setup: one classifier per aspect, each deciding all three classes at once (positive / negative / neutral).
@@ -39,6 +41,7 @@ L = α · L_aspect + (1 − α) · L_sentiment
 ## Repository structure
 
 ```
+├── Conference-Presentation.pdf     <- conference slide deck
 ├── notebooks/                      <- the 4 final notebooks that produced the paper's numbers
 │   ├── [FINAL][Skripsi]CASA-baseline.ipynb      baseline training + evaluation
 │   ├── [FINAL][Skripsi]CASA-MTL-Shuffle.ipynb   MTL training over the α grid
